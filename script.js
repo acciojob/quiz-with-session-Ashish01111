@@ -1,7 +1,4 @@
 //your JS code here.
-
-// Do not change code below this line
-// This code will just display the questions to the screen
 const questions = [
   {
     question: "What is the capital of France?",
@@ -19,8 +16,39 @@ const questions = [
     answer: "Russia",
   },
   {
+    question: "Which planet is known as the Red Planet?",
+    choices: ["Earth", "Venus", "Mars", "Jupiter"],
+    answer: "Mars",
+  },
+  {
+    question: "What is 5 × 5?",
+    choices: ["10", "20", "25", "30"],
+    answer: "25",
+  }
+];
+
+
+// Do not change code below this line
+// This code will just display the questions to the screen
+const questions = [
+  {
+    question: "What is the capital of France?",
+    choices: ["Paris", "London", "Berlin", "Madrid"],
+    answer: "Paris",
+  },
+  {
+    question: "What is the highest mountain in the world?",
+    choices: ["Everest", "Kilimanjaro", "Denali", "Matterhorn"],
+  
     question: "Which is the largest planet in our solar system?",
-    choices: ["Earth", "Jupiter", "Mars"],
+    choic  answer: "Everest",
+  },
+  {
+    question: "What is the largest country by area?",
+    choices: ["Russia", "China", "Canada", "United States"],
+    answer: "Russia",
+  },
+  {es: ["Earth", "Jupiter", "Mars"],
     answer: "Jupiter",
   },
   {
